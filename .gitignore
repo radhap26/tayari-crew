@@ -8,3 +8,5 @@ __pycache__/
 build/
 Pods/
 .DS_Store
+.idea/
+.flutter-plugins-dependencies
