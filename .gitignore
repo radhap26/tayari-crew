@@ -1,0 +1,10 @@
+.env
+serviceAccountKey.json
+GoogleService-Info.plist
+google-services.json
+venv/
+__pycache__/
+.dart_tool/
+build/
+Pods/
+.DS_Store
